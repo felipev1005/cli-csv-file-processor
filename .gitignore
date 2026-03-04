@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+
+# Logs / outputs (optional: keep folders, ignore files)
+logs/app.log
+output/*.csv
+reports/*.json
+reports/*.csv
+
+# PyCharm
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

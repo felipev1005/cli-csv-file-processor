@@ -1,0 +1,5 @@
+{
+  "required_columns": ["id", "name", "email", "date"],
+  "key_columns": ["id"],
+  "date_columns": ["date"]
+}

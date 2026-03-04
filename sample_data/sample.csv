@@ -1,0 +1,5 @@
+id,name,email,date
+1,  Alice  , alice@example.com , 2026-02-01
+2,Bob,bob@example.com,01/02/2026
+2,Bob Duplicate,bob2@example.com,2026-02-01
+3,,missingname@example.com,
